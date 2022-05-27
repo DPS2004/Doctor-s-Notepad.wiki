@@ -1,0 +1,1 @@
+The functions on this page are available without loading any extensions. They provide a base that most extensions build off of.
