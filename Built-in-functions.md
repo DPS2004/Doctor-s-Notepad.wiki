@@ -15,3 +15,24 @@ level:offset(-4) -- The beat parameter can be negative. It causes the beats to b
 
 level:comment(16, 'awesome') -- Places a comment on beat 12.
 ```
+
+## level:getbm(beat)
+Returns two numbers, `beat` and `measure`. This is calculated using existing `SetCrotchetsPerBar` events, and is one-indexed.
+
+Example:
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/10176105/170709998-b5c45030-eca3-4fae-a3a1-5306b17be954.png">
+
+```lua
+-- This example assumes that level.rdlevel contains the events seen above.
+
+print(level:getbm(0)) --  Prints "1, 1" in the console when main.lua is run.
+
+print(level:getbm(7)) --  Prints "1, 8"
+
+print(level:getbm(8)) --  Prints "2, 1"
+
+print(level:getbm(12)) -- Prints "3, 1"
+
+print(level:getbm(13)) -- Prints "3, 2"
+```
