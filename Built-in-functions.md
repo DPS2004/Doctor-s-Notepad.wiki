@@ -61,5 +61,31 @@ level:addevent(4, -- The beat to place this event at
 -- Note that the above code is equivalent to this function, available in the rooms extension.
 level.rooms[0]:pulsecamera(4, 2, 1, 1)
 -- Most events in RD have similar shortenings, making level:addevent() really only useful for developers!
+```
 
+## level:addfakeevent(beat, event, params)
+Adds a fake event to the internal fake event table. When `level:push()` or `level:save()` is called, these events are added to the level properly through a `level:fakehandler()`. `level:save()` is called at the end of every script by default.
+
+This function is only useful for developers, in conjunction with `level:fakehandler()`
+
+Example:
+```lua
+--TODO
+```
+
+## level:roomtable(room)
+Converts integers, arrays, and `room` objects to a table that can be used in an .rdlevel
+
+Example:
+```lua
+rt1 = level:roomtable(1)
+-- rt1 = {1}
+
+rt2 = level:roomtable({0, 3})
+-- rt2 = {0, 3}
+
+coolroom = level.rooms[2] -- only available with the rooms extension
+
+rt3 = level:roomtable(coolroom)
+--rt3 = {2}
 ```
