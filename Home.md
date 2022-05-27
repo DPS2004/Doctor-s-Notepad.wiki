@@ -12,7 +12,10 @@ or `luajit main.lua <project folder>` for a small performance boost.
 
 A project folder is a folder that contains an .rdlevel file named `level.rdlevel`, and all of the assets that it needs, and a lua script named `level.lua`. Example levels can be found in the repo.
 
+`level.lua` is where all code for a level is written, by manipulating the `level` object that is passed in.
+
 ## Extensions
 
 All functions in Doctor's Notepad are divided into different extensions. Extensions are loaded at the start of `main.lua`. If you wish to make your own extension, a template is provided.
 
+[[Built in functions]]
