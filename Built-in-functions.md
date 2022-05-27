@@ -19,6 +19,8 @@ level:comment(16, 'awesome') -- Places a comment on beat 12.
 ## level:getbm(beat)
 Returns two numbers, `beat` and `measure`. This is calculated using existing `SetCrotchetsPerBar` events, and is one-indexed.
 
+This function is not affected by `level:offset()`.
+
 Example:
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/10176105/170709998-b5c45030-eca3-4fae-a3a1-5306b17be954.png">
