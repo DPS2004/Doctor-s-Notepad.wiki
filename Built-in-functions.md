@@ -1,5 +1,8 @@
 The functions on this page are available without loading any extensions. They provide a base that most extensions build off of.
 
+## level:init(beat)
+Initializes the level, as well as all extensions. This is called automatically by the program, so you should not need to use this.
+
 ## level:offset(beat)
 Changes the global event offset by `beat` beats.
 
@@ -37,4 +40,26 @@ print(level:getbm(8)) --  Prints "2, 1"
 print(level:getbm(12)) -- Prints "3, 1"
 
 print(level:getbm(13)) -- Prints "3, 2"
+```
+
+## level:addevent(beat, event, params)
+Adds an event to the level. Most functions in extensions are based on this function. 
+
+Example:
+
+```lua
+level:addevent(4, -- The beat to place this event at
+   'PulseCamera', -- The event type
+   {
+      rooms = level:roomtable(0), -- Please see the level:roomtable() documentation below for more info
+      count = 2, -- How many times to pulse
+      frequency = 1, -- How far apart the pulses will be
+      strength = 1 -- Strength of the pulse
+   }
+)
+
+-- Note that the above code is equivalent to this function, available in the rooms extension.
+level.rooms[0]:pulsecamera(4, 2, 1, 1)
+-- Most events in RD have similar shortenings, making level:addevent() really only useful for developers!
+
 ```
