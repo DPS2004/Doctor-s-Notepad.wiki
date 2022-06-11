@@ -42,7 +42,31 @@ Scales the row on the x axis to `x` times its original size with a duration `dur
 
 Example:
 ```lua
-mycoolrow:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's horizontal size to 2 times its original size (equivalent to 200% in the editor) with a duration of 1 beat and InQuint ease
+mycoolrow:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's horizontal size to 2 times its original size (equivalent to 200% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:movesy(beat, y, duration, ease)
+Scales the row on the y axis to `y` times its original size with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movesy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolrow's vertical size to 1.5 times its original size (equivalent to 150% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:rotate(beat, rot, duration, ease)
+Rotates the row to `rot` degrees with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:rotate(3, 90, 0.5, 'OutSine') -- at beat 3, rotate mycoolrow to 90 degrees with a duration of 0.5 beats and OutSine ease.
+```
+
+## row:movepivot(beat, pivot, duration, ease)
+Moves the row's pivot to `pivot` with a duration `duration` and ease `ease`. `pivot` 0 is equivalent to 0% and `pivot` 1 is equivalent to 100%.
+
+Example:
+```lua
+mycoolrow:movepivot(2, 0.5, 1, 'InExpo') -- at beat 2, move the row's pivot to its center with a duration of 1 beat and InExpo ease.
 ```
 
 ## row:movecx(beat, x, duration, ease)
@@ -50,5 +74,162 @@ Offsets the row's character from its original position by `x`% on the x axis at 
 
 Example:
 ```lua
-mycoolrow:movecx(2, -5, 0.5, 'InElastic') -- at beat 2, offset the row's character by -5% (5% to the left) with a duration of 0.5 beats and InElastic ease
+mycoolrow:movecx(2, -5, 0.5, 'InElastic') -- at beat 2, offset the row's character by -5% (5% to the left) with a duration of 0.5 beats and InElastic ease.
+```
+
+## row:movecy(beat, y, duration, ease)
+Offsets the row's character from its original position by `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movecy(2, 10, 0.5, 'InElastic') -- at beat 2, offset the row's character by 10% (10% up) with a duration of 0.5 beats and InElastic ease.
+```
+
+## row:crotate(beat, rot, duration, ease)
+Rotates the row's character to `rot` degrees with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:crotate(4, -90, 1, 'OutElastic') -- at beat 4, rotate mycoolrow's character to -90 degrees with a duration of 1 beat and OutElastic ease.
+```
+
+## row:movecsx(beat, x, duration, ease)
+Scales the row's character on the x axis to `x` times its original size with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movecsx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's character's horizontal size to 2 times its original size (equivalent to 200% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:movecsy(beat, y, duration, ease)
+Scales the row's character on the y axis to `y` times its original size with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movecsy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolrow's character's vertical size to 1.5 times its original size (equivalent to 150% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:movehx(beat, x, duration, ease)
+Offsets the row's heart from its original position by `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movehx(2, -5, 0.5, 'InElastic') -- at beat 2, offset the row's heart by -5% (5% to the left) with a duration of 0.5 beats and InElastic ease.
+```
+
+## row:movehy(beat, y, duration, ease)
+Offsets the row's heart from its original position by `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movehy(2, 10, 0.5, 'InElastic') -- at beat 2, offset the row's heart by 10% (10% up) with a duration of 0.5 beats and InElastic ease.
+```
+
+## row:hrotate(beat, rot, duration, ease)
+Rotates the row's heart to `rot` degrees with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:hrotate(4, -90, 1, 'OutElastic') -- at beat 4, rotate mycoolrow's heart to -90 degrees with a duration of 1 beat and OutElastic ease.
+```
+
+## row:movehsx(beat, x, duration, ease)
+Scales the row's heart on the x axis to `x` times its original size with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movehsx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's heart's horizontal size to 2 times its original size (equivalent to 200% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:movehsy(beat, y, duration, ease)
+Scales the row's heart on the y axis to `y` times its original size with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:movehsy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolrow's heart's vertical size to 1.5 times its original size (equivalent to 150% in the editor) with a duration of 1 beat and InQuint ease.
+```
+
+## row:move(beat, p, duration, ease)
+A helper function to make creating multiple movements at once easier. `p` is a key-value table where the key is what function to call and the value is the parameter.
+
+Example:
+```lua
+mycoolrow:move(2, {     -- at beat 2,
+    movex = 40,         -- move the row to 40% on the x axis,
+    movesy = 0.5,       -- scale the row to half its size on the y axis,
+    rotate = 90,        -- rotate the row by 90 degrees, (you can also use rot!)
+    crotate = -90,         -- rotate the row's character by -90 degrees, (you can also use crot!)
+    hrotate = 180       -- rotate the row's heart by 180 degrees, (you can also use hrot!)
+}, 1, 'Linear')         -- with a duration of 1 beat and Linear ease.
+```
+
+## row:playexpression(beat, expression)
+Plays the expression `expression` at beat `beat`.
+
+Example:
+```lua
+mycoolrow:playexpression(2, 'happy') -- play the happy expression at beat 2
+```
+
+## row:swapexpression(beat, target, expression)
+TODO here i have no idea how it works ill see tomorrow lmao
+
+Example:
+```lua
+mycoolrow:swapexpression(2, 'happy', 'barely')
+```
+
+## row:setvisibleatstart(vis)
+Set whether the row will be visible at start.
+
+Example:
+```lua
+mycoolrow:setvisibleatstart(true) -- mycoolrow will be visible at start
+mycoolrow:setvisibleatstart(false) -- mycoolrow will no longer be visible at start
+```
+
+## row:setborder(beat, bordertype, color, opacity, duration, ease)
+Sets the row's border to `bordertype`, with the color `color`, opacity `opacity` at beat `beat` with a duration `duration` and ease `ease`.
+`bordertype` should be `None`, `Outline` or `Glow`.
+
+Example:
+```lua
+mycoolrow:setborder(2, 'Glow', 'FF0000', 100, 1, 'OutExpo') -- at beat 2, sets mycoolrow's border to Glow, with a color of FF0000 (red), opacity of 100 (fully opaque) with a duration of 1 beat and OutExpo ease.
+```
+
+## row:settint(beat, showtint, color, opacity, duration, ease)
+If `showtint` is true, sets the row's tint to `color` with `opacity`% opacity, with a duration `duration` and ease `ease`.
+If false, removes the tint from the row.
+
+Example:
+```lua
+mycoolrow:settint(4, true, '0000FF', 50, 1, 'OutExpo') -- at beat 4, sets mycoolrow's tint to 0000FF (blue), opacity of 50 with a duration of 1 beat and OutExpo ease.
+```
+
+## row:setopacity(beat, opacity, duration, ease)
+Sets the row's opacity to `opacity` at beat `beat` with a duration `duration` and ease `ease`.
+
+Example:
+```lua
+mycoolrow:setopacity(6, 50, 1, 'InQuint') -- at beat 6, set mycoolrow's opacity to 50% with a duration of 1 beat and InQuint ease.
+```
+
+## row:show(beat, smooth)
+Shows the row at beat `beat`. `smooth` 0 makes the transition instant, 1 makes the transition smooth (particles of smoke) and 2 makes the full transition, with the expanding of the row.
+
+Example:
+```lua
+mycoolrow:show(4, 0) -- at beat 4, show the row instantly
+mycoolrow:hide(6, 1) -- at beat 6, hide the row smoothly (more about this lower)
+mycoolrow:show(8, 2) -- at beat 8, show the full appearing of the row
+```
+
+## row:hide(beat, smooth)
+Shows the row at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+
+Example:
+```lua
+mycoolrow:hide(4, 1) -- at beat 4, hide the row smoothly
+mycoolrow:show(5, 0) -- at beat 5, show the row instantly
+mycoolrow:hide(8, 0) -- at beat 8, hide the row instantly
 ```
