@@ -225,7 +225,7 @@ mycoolrow:show(8, 2) -- at beat 8, show the full appearing of the row
 ```
 
 ## row:hide(beat, smooth)
-Shows the row at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+Hides the row at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
 
 Example:
 ```lua
