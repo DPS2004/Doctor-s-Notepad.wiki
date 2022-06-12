@@ -172,11 +172,11 @@ mycoolrow:playexpression(2, 'happy') -- play the happy expression at beat 2
 ```
 
 ## row:swapexpression(beat, target, expression)
-TODO here i have no idea how it works ill see tomorrow lmao
+Replaces the expression `target` with the expression `expression` at beat `beat`.
 
 Example:
 ```lua
-mycoolrow:swapexpression(2, 'happy', 'barely')
+mycoolrow:swapexpression(2, 'neutral', 'happy') -- replace the neutral expression with the happy expression at beat 2
 ```
 
 ## row:setvisibleatstart(vis)
@@ -215,7 +215,7 @@ mycoolrow:setopacity(6, 50, 1, 'InQuint') -- at beat 6, set mycoolrow's opacity 
 ```
 
 ## row:show(beat, smooth)
-Shows the row at beat `beat`. `smooth` 0 makes the transition instant, 1 makes the transition smooth (particles of smoke) and 2 makes the full transition, with the expanding of the row.
+Shows the whole row at beat `beat`. `smooth` 0 makes the transition instant, 1 makes the transition smooth (particles of smoke) and 2 makes the full transition, with the expanding of the row.
 
 Example:
 ```lua
@@ -225,11 +225,79 @@ mycoolrow:show(8, 2) -- at beat 8, show the full appearing of the row
 ```
 
 ## row:hide(beat, smooth)
-Hides the row at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+Hides the whole row at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
 
 Example:
 ```lua
 mycoolrow:hide(4, 1) -- at beat 4, hide the row smoothly
 mycoolrow:show(5, 0) -- at beat 5, show the row instantly
 mycoolrow:hide(8, 0) -- at beat 8, hide the row instantly
+```
+
+## row:showchar(beat, smooth)
+Shows only the row's character at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+
+Example:
+```lua
+mycoolrow:showchar(4, 1) -- at beat 4, show only the row's character smoothly
+mycoolrow:show(5, 0) -- at beat 5, show the whole row instantly
+mycoolrow:showchar(8, 0) -- at beat 8, show only the row's character instantly
+```
+
+## row:showrow(beat, smooth)
+Shows only the row's row (everything except the character) at beat `beat`. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+
+Example:
+```lua
+mycoolrow:showrow(4, 1) -- at beat 4, show only the row's row smoothly
+mycoolrow:show(5, 0) -- at beat 5, show the whole row instantly
+mycoolrow:showrow(8, 0) -- at beat 8, show only the row's row instantly
+```
+
+## row:togglevis(beat, smooth)
+Toggles the row's visibility at beat `beat`, shows the row if it's hidden and hides it if it's visible. `smooth` 0 makes the transition instant and 1 makes the transition smooth.
+
+Example:
+```lua
+mycoolrow:hide(2, 0) -- at beat 2, hide the row instantly
+mycoolrow:togglevis(4, 0) -- at beat 4, toggle its visibility, showing it instantly
+mycoolrow:togglevis(6, 1) -- at beat 6, toggle it again, hiding it smoothly
+```
+
+## level:allborder(beat, bordertype, color, opacity, duration, ease)
+Sets every row's border to `bordertype`, with the color `color`, opacity `opacity` at beat `beat` with a duration `duration` and ease `ease`.
+`bordertype` should be `None`, `Outline` or `Glow`.
+Same as calling `row:setborder` for every row manually.
+
+Example:
+```lua
+level:allborder(2, 'Glow', 'FF0000', 100, 1, 'OutExpo') -- at beat 2, sets every row's border to Glow, with a color of FF0000 (red), opacity of 100 (fully opaque) with a duration of 1 beat and OutExpo ease.
+```
+
+## level:allglow(beat, color, opacity, duration, ease)
+Sets every row's border to the glow, with the color `color`, opacity `opacity` at beat `beat` with a duration `duration` and ease `ease`.
+Same as calling `row:setborder` for every row manually or `level:allborder` with 'Glow' for `bordertype`.
+
+Example:
+```lua
+level:allglow(2, 'FF0000', 100, 1, 'OutExpo') -- at beat 2, sets every row's border to Glow, with a color of FF0000 (red), opacity of 100 (fully opaque) with a duration of 1 beat and OutExpo ease.
+```
+
+## level:alloutline(beat, color, opacity, duration, ease)
+Sets every row's border to the outline, with the color `color`, opacity `opacity` at beat `beat` with a duration `duration` and ease `ease`.
+Same as calling `row:setborder` for every row manually or `level:allborder` with 'Outline' for `bordertype`.
+
+Example:
+```lua
+level:alloutline(2, 'FF0000', 100, 1, 'OutExpo') -- at beat 2, sets every row's border to Outline, with a color of FF0000 (red), opacity of 100 (fully opaque) with a duration of 1 beat and OutExpo ease.
+```
+
+## level:alltint(beat, showtint, color, opacity, duration, ease)
+If `showtint` is true, sets every row's tint to `color` with `opacity`% opacity, with a duration `duration` and ease `ease`.
+If false, removes the tint from every row.
+Same as calling `row:settint` for every row manually.
+
+Example:
+```lua
+level:alltint(4, true, '0000FF', 50, 1, 'OutExpo') -- at beat 4, sets every row's tint to 0000FF (blue), opacity of 50 with a duration of 1 beat and OutExpo ease.
 ```
