@@ -155,8 +155,8 @@ A helper function to make creating multiple movements at once easier. `p` is a k
 Example:
 ```lua
 mycoolrow:move(2, {     -- at beat 2,
-    movex = 40,         -- move the row to 40% on the x axis,
-    movesy = 0.5,       -- scale the row to half its size on the y axis,
+    x = 40,         -- move the row to 40% on the x axis,
+    sy = 0.5,       -- scale the row to half its size on the y axis,
     rotate = 90,        -- rotate the row by 90 degrees, (you can also use rot!)
     crotate = -90,         -- rotate the row's character by -90 degrees, (you can also use crot!)
     hrotate = 180       -- rotate the row's heart by 180 degrees, (you can also use hrot!)
