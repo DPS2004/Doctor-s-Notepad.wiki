@@ -365,3 +365,14 @@ mycoolroom:stutter(2, 'Add', 1, 0.5, 4) -- create a new stutter at beat 2, with 
 mycoolroom:stutter(3, 'Cancel', 1, 0.5, 4) -- cancel the previous stutter. note that the parameters after Cancel do not affect this in any way
 ```
 
+## level: functions
+Additionally, each room-specific function can be called in the form: `level:function(beat, room, ...)`, where `room` is the room's index and `...` are the function parameters.  
+For functions that can be applied on-top, they can also be called `level:ontopfunction(beat, ...)`.  
+On-top functions: `setbg`, `setfg`, `flash`, `bassdrop`, `shake`, `xflip`, `yflip`, `floatingtext`, `camx`, `camy`, `camzoom`, `camrot`, `sepia`, `tile2`, `tile3`, `tile4`, `noise`, `glitchobstruction`, `hallofmirrors`, `hom`, `blackandwhite`, `grayscale`, `tilen`, `screentile`, `customscreenscroll`, `screenscroll`.
+
+Example:
+```lua
+level:sepia(1, 1, true) -- enable sepia on room 2 at beat 1
+level:ontopsepia(2, true) -- enable sepia on-top at beat 2
+level:sepia(3, 4) -- toggle (thus, disable) sepia on-top at beat 3
+```
