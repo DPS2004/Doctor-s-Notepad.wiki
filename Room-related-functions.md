@@ -29,19 +29,19 @@ mycoolroom:movey(6, 30, 0, 'OutQuad') -- at beat 6, move mycoolroom's y position
 ```
 
 ## room:movesx(beat, x, duration, ease)
-Scales the room on the x axis to `x` times its original size with a duration `duration` and ease `ease`.
+Scales the room on the x axis to `x`% with a duration `duration` and ease `ease`.
 
 Example:
 ```lua
-mycoolroom:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolroom's horizontal size to 2 times its original size (equivalent to 200% in the editor) with a duration of 1 beat and InQuint ease.
+mycoolroom:movesx(8, 200, 1, 'InQuint') -- at beat 8, set mycoolroom's horizontal size to 200% with a duration of 1 beat and InQuint ease.
 ```
 
 ## room:movesy(beat, y, duration, ease)
-Scales the room on the y axis to `y` times its original size with a duration `duration` and ease `ease`.
+Scales the room on the y axis to `y`% with a duration `duration` and ease `ease`.
 
 Example:
 ```lua
-mycoolroom:movesy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolroom's vertical size to 1.5 times its original size (equivalent to 150% in the editor) with a duration of 1 beat and InQuint ease.
+mycoolroom:movesy(6, 150, 1, 'InQuint') -- at beat 6, set mycoolroom's vertical size to 150% with a duration of 1 beat and InQuint ease.
 ```
 
 ## room:rotate(beat, rot, duration, ease)
@@ -74,9 +74,10 @@ A helper function to make creating multiple movements at once easier. `p` is a k
 Example:
 ```lua
 mycoolroom:move(2, {     -- at beat 2,
-    movex = 40,         -- move the room to 40% on the x axis,
-    movesy = 0.5,       -- scale the room to half its size on the y axis,
+    x = 40,         -- move the room to 40% on the x axis,
+    sy = 0.5,       -- scale the room to half its size on the y axis,
     rotate = 90,        -- rotate the room by 90 degrees, (you can also use rot!)
-    movepx = 20,        -- move the room's x pivot to 20%,
+    camx = 20,        -- move the room's camera's x position to 20%,
 }, 1, 'Linear')         -- with a duration of 1 beat and Linear ease.
 ```
+
