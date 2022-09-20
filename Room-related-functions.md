@@ -197,8 +197,18 @@ mycoolroom:setperspective(2, { -- at beat 2,
 ```
 
 ## room:floatingtext(beat, text, times, x, y, size, angle, mode, showChildren, color, outlineColor, anchor, fadeOutRate)
-TO-DO: this  
-dear god
+Creates a floating text at beat `beat` with the text `text` at `x` and `y`. Its size is `size` (pixels? no idea), rotated at `angle` degrees, its text color is `color` and outline color is `outlineColor`.  
+`anchor` dictates how it should be anchored should either be `'MiddleLeft'`, `'MiddleCenter'`, `'MiddleRight'`, `'UpperLeft'`, `'UpperCenter'`, `'UpperRight'`, `'LowerLeft'`, `'LowerCenter'` or `'LowerRight'`.  
+`times` is an array of numbers of when the text should advance, relative to the initial floating text event.  
+`mode` is how it should fade out: `'FadeOut'` makes it slowly fade out for `fadeOutRate` beats, while `'HideAbruptly'` makes it disappear instantly after `fadeOutRate` beats.  
+`color` and `outlineColor` are strings in hexadecimal format, like `ff0000`.
+
+Example:
+```lua
+mycoolroom:floatingtext(3.5, 'Yo!\nYo, again!\nwoo', {1, 3}, 50, 50, 16, 0, 'FadeOut', true, 'ff0000', '0000ff', 'MiddleCenter', 2)
+-- at beat 3.5, make a floating text at 50x 50y, with a size of 16 and 0 rotation, and have it advance after 1 beat to 'Yo, again!' and then, 2 beats later (3 beats after the initial event, 2 beats after the previous advance) advance to 'woo'
+-- additionally, text color is red ('ff0000') and outline color is blue ('0000ff')
+```
 
 ## room:settheme(beat, theme)
 Set the room's theme to `theme` at beat `beat`.
