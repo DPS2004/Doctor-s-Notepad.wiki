@@ -301,3 +301,11 @@ Example:
 ```lua
 level:alltint(4, true, '0000FF', 50, 1, 'OutExpo') -- at beat 4, sets every row's tint to 0000FF (blue), opacity of 50 with a duration of 1 beat and OutExpo ease.
 ```
+
+## level:hideallatstart()
+Takes no parameters, and simply marks all rows to be hidden at the start of the level.
+
+Example:
+```lua
+level:hideallatstart()
+```
