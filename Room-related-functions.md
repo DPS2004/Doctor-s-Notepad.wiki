@@ -240,7 +240,7 @@ print(mycoolroom:getpreset(3, 'rain', 'intensity')) -- print the rain preset's i
 ```
 
 ## room:sepia(beat, state)
-Enable or disable the Sepia preset according to `state`.  
+Enable or disable the 'Sepia' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -250,7 +250,7 @@ mycoolroom:sepia(2, true)
 ```
 
 ## room:vhs(beat, state)
-Enable or disable the VHS preset according to `state`.  
+Enable or disable the 'VHS' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -259,7 +259,7 @@ mycoolroom:vhs(2, true)
 ```
 
 ## room:silhouettesonhbeat(beat, state)
-Enable or disable the Silhouettes on Heartbeat preset according to `state`.  
+Enable or disable the 'Silhouettes on Heartbeat' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -268,7 +268,7 @@ mycoolroom:silhouettesonhbeat(2, true)
 ```
 
 ## room:vignette(beat, state)
-Enable or disable the Vignette preset according to `state`.  
+Enable or disable the 'Vignette' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -277,7 +277,7 @@ mycoolroom:vignette(2, true)
 ```
 
 ## room:vignetteflicker(beat, state)
-Enable or disable the Vignette Flicker preset according to `state`.  
+Enable or disable the 'Vignette Flicker' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -286,7 +286,7 @@ mycoolroom:vignetteflicker(2, true)
 ```
 
 ## room:colourfulshockwaves(beat, state)
-Enable or disable the Colourful Shockwaves preset according to `state`.  
+Enable or disable the 'Colourful Shockwaves' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -295,7 +295,7 @@ mycoolroom:colourfulshockwaves(2, true)
 ```
 
 ## room:bassdroponhit(beat, state)
-Enable or disable the Bass Drop on Hit preset according to `state`.  
+Enable or disable the 'Bass Drop on Hit' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -304,7 +304,7 @@ mycoolroom:bassdroponhit(2, true)
 ```
 
 ## room:shakeonheartbeat(beat, state)
-Enable or disable the Shake on Heartbeat preset according to `state`.  
+Enable or disable the 'Shake on Heartbeat' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -313,7 +313,7 @@ mycoolroom:shakeonheartbeat(2, true)
 ```
 
 ## room:shakeonhit(beat, state)
-Enable or disable the Shake on Hit preset according to `state`.  
+Enable or disable the 'Shake on Hit' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -322,7 +322,7 @@ mycoolroom:shakeonhit(2, true)
 ```
 
 ## room:tile2(beat, state)
-Enable or disable the Screen Tile 2x2 preset according to `state`.  
+Enable or disable the 'Screen Tile 2x2' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -332,7 +332,7 @@ mycoolroom:tile2(2, true)
 ```
 
 ## room:tile3(beat, state)
-Enable or disable the Screen Tile 3x3 preset according to `state`.  
+Enable or disable the 'Screen Tile 3x3' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -342,7 +342,7 @@ mycoolroom:tile3(2, true)
 ```
 
 ## room:tile4(beat, state)
-Enable or disable the Screen Tile 4x4 preset according to `state`.  
+Enable or disable the 'Screen Tile 4x4' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -352,7 +352,7 @@ mycoolroom:tile4(2, true)
 ```
 
 ## room:lightstripvert(beat, state)
-Enable or disable the Vertical Light Strip preset according to `state`.  
+Enable or disable the 'Vertical Light Strip' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -361,7 +361,7 @@ mycoolroom:lightstripvert(2, true)
 ```
 
 ## room:screenscrollx(beat, state)
-Enable or disable the Horizontal Screen Scroll + VHS preset according to `state`.  
+Enable or disable the 'Horizontal Screen Scroll + VHS' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -370,7 +370,7 @@ mycoolroom:screenscrollx(2, true)
 ```
 
 ## room:screenscrolly(beat, state)
-Enable or disable the Vertical Screen Scroll + VHS preset according to `state`.  
+Enable or disable the 'Vertical Screen Scroll + VHS' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -379,7 +379,7 @@ mycoolroom:screenscrolly(2, true)
 ```
 
 ## room:rowglowwhite(beat, state)
-Enable or disable the Row Glow White preset according to `state`.  
+Enable or disable the 'Row Glow White' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -388,7 +388,7 @@ mycoolroom:rowglowwhite(2, true)
 ```
 
 ## room:rowoutline(beat, state)
-Enable or disable the Row Outline preset according to `state`.  
+Enable or disable the 'Row Outline' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -397,7 +397,7 @@ mycoolroom:rowoutline(2, true)
 ```
 
 ## room:rowsilhouetteglow(beat, state)
-Enable or disable the Row Silhouette Glow preset according to `state`.  
+Enable or disable the 'Row Silhouette Glow' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -406,7 +406,7 @@ mycoolroom:rowsilhouetteglow(2, true)
 ```
 
 ## room:rowshadow(beat, state)
-Enable or disable the Row Shadow preset according to `state`.  
+Enable or disable the 'Row Shadow' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -415,7 +415,7 @@ mycoolroom:rowshadow(2, true)
 ```
 
 ## room:rowallwhite(beat, state)
-Enable or disable the Row All White preset according to `state`.  
+Enable or disable the 'Row All White' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -424,7 +424,7 @@ mycoolroom:rowallwhite(2, true)
 ```
 
 ## room:rowplain(beat, state)
-Enable or disable the Row Plain preset according to `state`.  
+Enable or disable the 'Row Plain' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -433,7 +433,7 @@ mycoolroom:rowplain(2, true)
 ```
 
 ## room:screenscrollxsansvhs(beat, state)
-Enable or disable the Horizontal Screen Scroll preset according to `state`.  
+Enable or disable the 'Horizontal Screen Scroll' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -442,7 +442,7 @@ mycoolroom:screenscrollxsansvhs(2, true)
 ```
 
 ## room:screenscrollysansvhs(beat, state)
-Enable or disable the Vertical Screen Scroll preset according to `state`.  
+Enable or disable the 'Vertical Screen Scroll' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -451,7 +451,7 @@ mycoolroom:screenscrollysansvhs(2, true)
 ```
 
 ## room:cutscene(beat, state)
-Enable or disable the Cutscene Mode preset according to `state`.  
+Enable or disable the 'Cutscene Mode' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -460,7 +460,7 @@ mycoolroom:cutscene(2, true)
 ```
 
 ## room:blackout(beat, state)
-Enable or disable the Blackout preset according to `state`.  
+Enable or disable the 'Blackout' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -469,7 +469,7 @@ mycoolroom:blackout(2, true)
 ```
 
 ## room:noise(beat, state)
-Enable or disable the Noise preset according to `state`.  
+Enable or disable the 'Noise' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -479,7 +479,7 @@ mycoolroom:noise(2, true)
 ```
 
 ## room:glitchobstruction(beat, state)
-Enable or disable the Glitch Obstruction preset according to `state`.  
+Enable or disable the 'Glitch Obstruction' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.
 
@@ -489,7 +489,7 @@ mycoolroom:glitchobstruction(2, true)
 ```
 
 ## room:matrix(beat, state)
-Enable or disable the Matrix preset according to `state`.  
+Enable or disable the 'Matrix' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -498,7 +498,7 @@ mycoolroom:matrix(2, true)
 ```
 
 ## room:confetti(beat, state)
-Enable or disable the Confetti preset according to `state`.  
+Enable or disable the 'Confetti' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -507,7 +507,7 @@ mycoolroom:confetti(2, true)
 ```
 
 ## room:fallingpetals(beat, state)
-Enable or disable the Falling Petals preset according to `state`.  
+Enable or disable the 'Falling Petals' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -516,7 +516,7 @@ mycoolroom:fallingpetals(2, true)
 ```
 
 ## room:fallingpetalsinstant(beat, state)
-Enable or disable the Falling Petals Instant preset according to `state`.  
+Enable or disable the 'Falling Petals Instant' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -525,7 +525,7 @@ mycoolroom:fallingpetalsinstant(2, true)
 ```
 
 ## room:fallingpetalssnow(beat, state)
-Enable or disable the Falling Petals Snow preset according to `state`.  
+Enable or disable the 'Falling Petals Snow' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -534,7 +534,7 @@ mycoolroom:fallingpetalssnow(2, true)
 ```
 
 ## room:snow(beat, state)
-Enable or disable the Snow preset according to `state`.  
+Enable or disable the 'Snow' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -543,7 +543,7 @@ mycoolroom:snow(2, true)
 ```
 
 ## room:orangebloom(beat, state)
-Enable or disable the Orange Bloom preset according to `state`.  
+Enable or disable the 'Orange Bloom' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -552,7 +552,7 @@ mycoolroom:orangebloom(2, true)
 ```
 
 ## room:bluebloom(beat, state)
-Enable or disable the Blue Bloom preset according to `state`.  
+Enable or disable the 'Blue Bloom' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -561,7 +561,7 @@ mycoolroom:bluebloom(2, true)
 ```
 
 ## room:hallofmirrors(beat, state)
-Enable or disable the Hall of Mirrors preset according to `state`.  
+Enable or disable the 'Hall of Mirrors' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.  
 Has an alias: `room:hom(beat, state)`
@@ -573,7 +573,7 @@ mycoolroom:hom(4, false)
 ```
 
 ## room:blackandwhite(beat, state)
-Enable or disable the Grayscale preset according to `state`.  
+Enable or disable the 'Grayscale' preset according to `state`.  
 Omit `state` to toggle it instead!  
 Can also be applied on-top.  
 Has an alias: `room:grayscale(beat, state)`
@@ -585,7 +585,7 @@ mycoolroom:grayscale(4, false)
 ```
 
 ## room:numbersabovepulses(beat, state)
-Enable or disable the Numbers above Pulses preset according to `state`.  
+Enable or disable the 'Numbers above Pulses' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -594,7 +594,7 @@ mycoolroom:numbersabovepulses(2, true)
 ```
 
 ## room:funk(beat, state)
-Enable or disable the Funk preset according to `state`.  
+Enable or disable the 'Funk' preset according to `state`.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -603,7 +603,7 @@ mycoolroom:funk(2, true)
 ```
 
 ## room:rain(beat, state, intensity, duration, ease)
-Enable or disable the Rain preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Rain' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -612,7 +612,7 @@ mycoolroom:rain(2, true, 50)
 ```
 
 ## room:grain(beat, state, intensity, duration, ease)
-Enable or disable the Grain preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Grain' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -621,7 +621,7 @@ mycoolroom:grain(2, true, 50)
 ```
 
 ## room:mosaic(beat, state, intensity, duration, ease)
-Enable or disable the Mosaic preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Mosaic' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -630,7 +630,7 @@ mycoolroom:mosaic(2, true, 50, 2, 'OutExpo')
 ```
 
 ## room:bloom(beat, state, threshold, intensity, color)
-Enable or disable the Bloom preset according to `state`, with a threshold of `threshold`, `intensity` intensity and `color` color.  
+Enable or disable the 'Bloom' preset according to `state`, with a threshold of `threshold`, `intensity` intensity and `color` color.  
 Omit `state` to toggle it instead!  
 Color is a string in hexadecimal format, like `'000000'`.
 
@@ -640,7 +640,7 @@ mycoolroom:bloom(2, true, 0.3, 2, '000000')
 ```
 
 ## room:screenwaves(beat, state, intensity, duration, ease)
-Enable or disable the Screen Waves preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Screen Waves' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -649,7 +649,7 @@ mycoolroom:screenwaves(2, true, 50, 1, 'InOutQuint')
 ```
 
 ## room:drawing(beat, state, intensity, duration, ease)
-Enable or disable the Drawing preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Drawing' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -658,7 +658,7 @@ mycoolroom:drawing(2, true, 50, 1, 'InOutQuint')
 ```
 
 ## room:jpeg(beat, state, intensity, duration, ease)
-Enable or disable the JPEG preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'JPEG' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -667,7 +667,7 @@ mycoolroom:jpeg(2, true, 50, 1, 'InOutQuint')
 ```
 
 ## room:tilen(beat, state, floatX, floatY)
-Enable or disable the Custom Screen Tile preset according to `state`, with `floatX` horizontal tiles and `floatY` vertical tiles.  
+Enable or disable the 'Custom Screen Tile' preset according to `state`, with `floatX` horizontal tiles and `floatY` vertical tiles.  
 Omit `state` to toggle it instead!  
 Can be applied on-top.  
 Has an alias, `room:screentile`.
@@ -679,7 +679,7 @@ mycoolroom:screentile(4, false, 2, 3)
 ```
 
 ## room:customscreenscroll(beat, state, floatX, floatY)
-Enable or disable the Custom Screen Scroll preset according to `state`, scrolling at the speed of `floatX` horizontally and `floatY` vertically.  
+Enable or disable the 'Custom Screen Scroll' preset according to `state`, scrolling at the speed of `floatX` horizontally and `floatY` vertically.  
 Omit `state` to toggle it instead!  
 Can be applied on-top.  
 Has an alias, `room:screenscroll`.
@@ -691,7 +691,7 @@ mycoolroom:screenscroll(4, false, 2, 3)
 ```
 
 ## room:aberration(beat, state, intensity, duration, ease)
-Enable or disable the Aberration preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Aberration' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -700,7 +700,7 @@ mycoolroom:aberration(2, true, 75, 2, 'InExpo')
 ```
 
 ## room:blizzard(beat, state, intensity, duration, ease)
-Enable or disable the Blizzard preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Enable or disable the 'Blizzard' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
 Omit `state` to toggle it instead!  
 
 Example:
@@ -709,7 +709,7 @@ mycoolroom:blizzard(2, true, 75, 2, 'InExpo')
 ```
 
 ## room:wavyrows(beat, state, amplitude, frequency, duration)
-Enable or disable the Wavy Rows preset according to `state`, with an amplitude of `amplitude`, with a duration of `duration` beats. Additionally, sets the frequency to `frequency`.  
+Enable or disable the 'Wavy Rows' preset according to `state`, with an amplitude of `amplitude`, with a duration of `duration` beats. Additionally, sets the frequency to `frequency`.  
 Omit `state` to toggle it instead!  
 Omit `amplitude` or `frequency` to not set them!
 
