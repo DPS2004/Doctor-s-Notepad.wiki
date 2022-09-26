@@ -1,7 +1,7 @@
 The functions on this page are available by loading the room.lua extension. It is loaded by default.
 
 ## level:setuprooms(beat)
-Creates some helpful room events at beat `beat`: a `Move Room` event which moves the rooms to 50x 50y and scales them to 100%x 100%y and a `Set Room Content Mode` event that makes the rooms stretch.  
+Creates some helpful room events at beat `beat`: a `Move Room` event which moves the room to 50x 50y and scales them to 100%x 100%y and a `Set Room Content Mode` event that makes the room stretch for every room.  
 `beat` can be omitted and they will be created at the start of the level.
 
 Example:
