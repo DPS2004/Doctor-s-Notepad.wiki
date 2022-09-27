@@ -9,6 +9,14 @@ Example:
 level:setuprooms() -- it's that simple!
 ```
 
+## level:reorderrooms(beat, r1, r2, r3, r4)
+Orders the rooms in the order `r1`, `r2`, `r3`, `r4` at beat `beat`. The first room is the highest, showing above all the others and the last room is the lowest, showing under all the others. Note that `r1`, `r2`, `r3` and `r4` are 0-indexed.
+
+Example:
+```lua
+level:reorderrooms(2, 1, 0, 2, 3) -- room 2 becomes above all the others, then comes room 1, 3 and 4
+```
+
 ## level:getroom(index)
 Returns the room at index `index` (0-3 for regular rooms, 4 for the ontop room) in the form of an object with functions to modify values of it.
 
