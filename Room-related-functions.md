@@ -735,7 +735,7 @@ Omitting `endcolor` and `endopacity` will set them to `startcolor` and `startopa
 Example:
 ```lua
 mycoolroom:flash(2, 'ffffff', 100, nil, 0, 2, "InQuint", false) -- flash the room in the foreground at beat 2, starting at white with an opacity of 100 and ending at white with an opacity of 0, over 2 beats and with InQuint easing.
-
+```
 ## room:pulsecamera(beat, count, frequency, strength)
 Pulse the room's camera at beat `beat` for `count` times (must be at least 1), with `frequency` beats between each pulse and `strength` strength.  
 `strength` must be 0, 1 or 2.
