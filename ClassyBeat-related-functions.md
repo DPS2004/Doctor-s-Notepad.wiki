@@ -87,3 +87,34 @@ mycoolrow:rotate(7, 20, 4, 'InOutSine')
 mycoolrow:rotate(11, 0, 4, 'InOutSine')
  -- Rotation!! woo
 ```
+
+## row:lockposition(beat, lock)
+
+"Locks" the position of the row, allowing using the function `classyoffset`.
+
+Note: unlike the name suggests, does **not** really lock the row. The row can still be moved, however, it is not recommended to do so.
+
+Example:
+```lua
+mycoolrow:lockposition(1, true) -- Lock the row in place
+mycoolrow:classyoffset(1, 1, { -- Offset the first pulse (more on this later)
+	y = 30
+}, 1, 'Linear')
+mycoolrow:lockposition(2, false) -- Unlock the row
+mycoolrow:movey(2, 20, 1, 'OutExpo') -- We can move it again
+```
+
+## row:classyoffset(beat, part, p, duration, ease)
+
+Moves the part `part` much like a decoration's `move` function, with `p` being a table of movements.  
+`part` can be: 0 (connector), 1-6 (pulses), 7 (hitbar), 8 (heart)
+
+Example:
+```lua
+mycoolrow:lockposition(1, true)
+mycoolrow:classyoffset(1, 1, { -- Offset the first pulse 
+	y = 30
+}, 1, 'Linear')
+mycoolrow:lockposition(2, false)
+mycoolrow:movey(2, 20, 1, 'OutExpo') -- Move the row, the beat remains offset!
+```
