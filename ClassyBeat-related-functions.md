@@ -87,20 +87,3 @@ mycoolrow:rotate(7, 20, 4, 'InOutSine')
 mycoolrow:rotate(11, 0, 4, 'InOutSine')
  -- Rotation!! woo
 ```
-
-## classy:lock(beat, usePivot)
-
-By default, ClassyBeats are moved using their X and Y positions to where they should be, which doesn't bode well with rotation. However, if this function is called and `usePivot` is set to `true`, ClassyBeats will instead change their horizontal pivot to achieve the effect, allowing the use of rotation, at the potential cost of side-effects.  
-if `usePivot` is set to `false`, ClassyBeats will once again be moved using their X and Y positions instead of pivots.
-
-Note: this function will **cancel** ongoing movements and teleport ClassyBeats to their destination. Calling this when they are not moving shouldn't be a problem, though.
-
-Example:
-```lua
-mycoolrow:classyusepivot(1, true) -- Set-up pivot movement
-mycoolrow:rotate(1, 20, 2, 'OutSine')
-mycoolrow:rotate(3, -20, 4, 'InOutSine')
-mycoolrow:rotate(7, 20, 4, 'InOutSine')
-mycoolrow:rotate(11, 0, 4, 'InOutSine')
- -- Rotation!! woo
-```
