@@ -25,7 +25,7 @@ myConditional2 = level:lasthitconditional('my conditional', -1, 'Missed') -- A c
 ```
 
 ## level:lasthit(name, row, result)
-Alias for 
+Alias for level:lasthitconditional
 
 ## level:timesexecutedconditional(name, times)
 Returns a new conditional object whose name is `name`.  
@@ -37,7 +37,7 @@ myConditional3 = level:timesexecutedconditional('my conditional', 3) -- A condit
 ```
 
 ## level:timesexecuted(name, row, result)
-Alias for level:timesexecutedconditional()
+Alias for level:timesexecutedconditional
 
 ## level:languageconditional(name, language)
 Returns a new conditional object whose name is `name`.  
@@ -50,7 +50,7 @@ myConditional4 = level:languageconditional('my conditional', 'English') -- A con
 ```
 
 ## level:language(name, language)
-Alias for level:languageconditional()
+Alias for level:languageconditional
 
 ## level:playermodeconditional(name, isTwoPlayer)
 Returns a new conditional object whose name is `name`.  
@@ -63,7 +63,7 @@ myConditional5 = level:playermodeconditional('my conditional', true) -- A condit
 ```
 
 ## level:playermode(name, isTwoPlayer)
-Alias for level:playermodeconditional()
+Alias for level:playermodeconditional
 
 ## conditional:red(isRed)
 If `isRed` is true, the conditional is set to red mode. Otherwise, it's set to blue mode.  
