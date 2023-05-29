@@ -56,19 +56,19 @@ mycooldeco:movey(6, 30, 0, 'OutQuad') -- at beat 6, move mycooldeco's y position
 ```
 
 ## decoration:movesx(beat, x, duration, ease)
-Scales the decoration on the x axis to `x`% with a duration `duration` and ease `ease`.
+Scales the decoration on the x axis to `x/100`% with a duration `duration` and ease `ease`.
 
 Example:
 ```lua
-mycooldeco:movesx(8, 200, 1, 'InQuint') -- at beat 8, set mycooldeco's horizontal size to 200% with a duration of 1 beat and InQuint ease.
+mycooldeco:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycooldeco's horizontal size to 200% with a duration of 1 beat and InQuint ease.
 ```
 
 ## decoration:movesy(beat, y, duration, ease)
-Scales the decoration on the y axis to `y`% with a duration `duration` and ease `ease`.
+Scales the decoration on the y axis to `y/100`% with a duration `duration` and ease `ease`.
 
 Example:
 ```lua
-mycooldeco:movesy(6, 150, 1, 'InQuint') -- at beat 6, set mycooldeco's vertical size to 150% with a duration of 1 beat and InQuint ease.
+mycooldeco:movesy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycooldeco's vertical size to 150% with a duration of 1 beat and InQuint ease.
 ```
 
 ## decoration:rotate(beat, rot, duration, ease)
