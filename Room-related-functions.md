@@ -29,6 +29,21 @@ mycoolroom:movex(1, 75, 1, 'Linear')
 -- The function used above will be explained later.
 ```
 
+## level:parseroom(room, returntable)
+Returns a room in either a numerical or table format. Only useful for developers.
+```lua
+mycoolroom = level:getroom(0)
+normalrow = level:getrow(1)
+
+print( level:parseroom(mycoolroom) ) -- 0
+print( level:parseroom(0) ) -- 0
+
+print( level:parseroom(mycoolroom, true) == mycoolroom ) -- true
+print( level:parseroom(0, true) == mycoolroom ) -- true
+
+print( level:parseroom(normalrow) ) -- Error!
+```
+
 ## room:movex(beat, x, duration, ease)
 Moves the room to `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.
 
