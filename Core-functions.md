@@ -31,7 +31,7 @@ level:dialog(2, 'Samurai_Happy: This is nice!', true, Bottom, Left) -- Dialogue 
 ```
 
 ## level:hidedialog(beat)
-Shorthand for `level:dialog(beat, '', false, nil, nil, nil).  
+Shorthand for `level:dialog(beat, '', false, nil, nil, nil)`.  
 Stops the current dialogue, does nothing if there is no dialogue at the time of execution.  
 Has an alias, `level:hidedialogue`.
 
