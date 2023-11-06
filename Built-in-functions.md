@@ -19,6 +19,47 @@ level:offset(-4) -- The beat parameter can be negative. It causes the beats to b
 level:comment(16, 'awesome') -- Places a comment on beat 12.
 ```
 
+## level:tag(tag, func)
+`tag` is a string and `func` is an omittable function.  
+If `func` is omitted, causes all events from this point onwards to have the tag `tag` (until changed or ended).
+If `func` is not omitted, runs it and then automatically clears the tag.  
+
+Example:
+```lua
+level:tag("CoolTag")
+level:comment(2, "woah!", "FF0000") -- this is tagged with `CoolTag`..
+level:comment(3, "hi!!", "0000FF") -- ..and so is this!
+
+level:tag("CoolTag2", function()
+    level:comment(4, "haha!!!", "00FF00") -- this is tagged with `CoolTag2`..
+end)
+
+level:comment(5, "aw.") -- ..but this is not tagged at all!
+```
+
+## level:endtag()
+Clears the tag for new events.  
+
+Example:
+```lua
+level:tag("CoolTag")
+level:comment(2, "woah!", "FF0000") -- this is tagged with `CoolTag`..
+level:endtag()
+level:comment(3, "hi!!", "0000FF") -- ..but this is not!
+```
+
+## level:durationmult(dmult)
+Causes all events created after this to have their duration multiplied by `dmult`.  
+
+Example:
+```lua
+level:speed(2, 1.5, nil, 'Linear', 1) -- Explained in the Core functions part of the Wiki. Has a duration of 1.5 beats
+level:durationmult(2)
+level:speed(5, 1.5, nil, 'Linear', 1) -- This has a duration of 3 beats!
+level:durationmult(1)
+level:speed(10, 1.5, nil, 'Linear', 1) -- Back to 1.5 beats
+```
+
 ## level:getbm(beat)
 Returns two numbers, `beat` and `measure`. This is calculated using existing `SetCrotchetsPerBar` events, and is one-indexed.
 
