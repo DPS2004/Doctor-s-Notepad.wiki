@@ -2,12 +2,21 @@ The functions on this page are available by loading the bossbar.lua extension. I
 
 ## level:newbossbar(room, patienthp, virushp, gameoverbar, gameoverfunc = function(beat) end, applyweight = false, hpflash = 0.5, hpeaseduration = 1, hpease = 'OutCubic', patienthpvar = 'f0', virushpvar = 'f1', weightvar = 'f2')
 Creates a new boss bar for room index `room`, with two components: the patient and virus bars. On hit, the virus takes damage, and on miss, the patient takes damage. The bars start off enabled, but the object as a whole is not.  
+
 `patienthp` is the starting/max hp of the patient bar, and `virushp` is the starting/max hp of the virus. By default, this correlates 1:1 to the amount of hits/misses required for the bar to fully drain.  
+
 `gameoverbar` is the bar that the level will jump to on a game over, or when the patient hp bar reaches 0.  
+
 `gameoverfunc` is a function that will take the first beat of `gameoverbar` as a parameter.  
-`applyweight`, if supplied and set to `true`, will read from `weightvar` instead of damaging a constant 1 from the hp on hit/miss. If not supplied, `weightvar` will not be set or used at all.  
+
+`applyweight`, if supplied and set to `true`, will read from `weightvar` instead of damaging a constant 1 from the hp on hit/miss. If not supplied, 
+
+`weightvar` will not be set or used at all.  
+
 `hpflash` is the duration for the regular low hp flashing animation and duration of the white flash on bar damage.  
+
 `hpeaseduration` and `hpease` are the duration and ease for the damage animation, when the bar smoothly lowers in size.  
+
 `patienthpvar`, `virushpvar` and `weightvar` are variables that will be used by the bars to store the patient's and virus' health, and the hit weight respectively.  
 
 The bar uses a few tags and conditionals for its functionality, all with the prefix `dn.bossbar(room)`, with `room` being the index of the bar's room. The tags used are: 
