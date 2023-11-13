@@ -7,8 +7,12 @@ Setting a config value to the wrong type (different than the type it has in the 
 
 ## extensions
 List of strings determining what extensions to load. Trying to use any extension that is not loaded here will error.  
-Default value: `{'core', 'row', 'room', 'decoration', 'color', 'sound', 'classybeat', 'conditional'}`
+Default value: `{'core', 'row', 'room', 'decoration', 'color', 'sound', 'classybeat', 'conditional', 'advancedtext', 'bossbar'}`
 
 ## initevents
 Whether to create initial events at the start of the level, which include: Move Row events, Move Room events, Scale Room events and Set Room Content Mode events.
+Default value: `true`
+
+## bossgameoverevents
+Whether to create default events on a game over, if using a boss bar. These include a CCM event calling `CurrentSongVol(0, 0)`, a status sign showing `'GAME OVER'` and a `High` on-top Shake Screen event.
 Default value: `true`
