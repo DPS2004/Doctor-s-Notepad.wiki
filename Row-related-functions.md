@@ -28,7 +28,7 @@ Moves the row to `x`% on the x axis at beat `beat` with a duration `duration` an
 Example:
 ```lua
 mycoolrow:movex(4, 75, 1, 'OutExpo') -- at beat 4, move mycoolrow's x position to 75% with a duration of 1 beat and OutExpo ease
-mycoolrow:movex(6, '{f0}', 1, 'Linear') -- and at beat 6, move to f0 over 1 beat, linearly. if f0 is 0.25, it goes to the first quarter of the left
+mycoolrow:movex(6, '{f0}', 1, 'Linear') -- and at beat 6, move to f0 over 1 beat, linearly. if f0 is 25, it will go to 25%
 ```
 
 ## row:movey(beat, y, duration, ease)
