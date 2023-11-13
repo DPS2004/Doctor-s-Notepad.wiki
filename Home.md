@@ -16,6 +16,6 @@ A project folder is a folder that contains an .rdlevel file named `level.rdlevel
 
 ## Extensions
 
-All functions in Doctor's Notepad are divided into different extensions. Extensions are loaded at the start of `main.lua`. If you wish to make your own extension, a template is provided.
+All functions in Doctor's Notepad are divided into different extensions. Extensions are loaded in the [config](https://github.com/DPS2004/Doctor-s-Notepad/wiki/Config). If you wish to make your own extension, a template is provided.
 
 [[Built in functions]]
