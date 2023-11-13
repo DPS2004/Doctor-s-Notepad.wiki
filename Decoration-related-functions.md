@@ -39,40 +39,46 @@ Example:
 mycooldeco:setroom(2, 1)
 ```
 
-## decoration:movex(beat, x, duration, ease)
-Moves the decoration to `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.
+## decoration:movex(beat, v, duration, ease)
+Moves the decoration to `v`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.  
+`v` can be a string surrounded by `{}` instead, representing a RDCode formula.room) to 1 (right side of the room). 
 
 Example:
 ```lua
 mycooldeco:movex(4, 75, 1, 'OutExpo') -- at beat 4, move mycooldeco's x position to 75% with a duration of 1 beat and OutExpo ease
+mycoolrow:movex(6, '{f0}', 1, 'Linear') -- and at beat 6, move to f0 over 1 beat, linearly. if f0 is 25, it will go to 25%
 ```
 
-## decoration:movey(beat, y, duration, ease)
-Moves the decoration to `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.
+## decoration:movey(beat, v, duration, ease)
+Moves the decoration to `v`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.  
+`v` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
 mycooldeco:movey(6, 30, 0, 'OutQuad') -- at beat 6, move mycooldeco's y position to 30% with a duration of 0 beats and OutQuad ease
 ```
 
-## decoration:movesx(beat, x, duration, ease)
-Scales the decoration on the x axis to `x/100`% with a duration `duration` and ease `ease`.
+## decoration:movesx(beat, v, duration, ease)
+Scales the decoration on the x axis to `v`% with a duration `duration` and ease `ease`.  
+`v` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
 mycooldeco:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycooldeco's horizontal size to 200% with a duration of 1 beat and InQuint ease.
 ```
 
-## decoration:movesy(beat, y, duration, ease)
-Scales the decoration on the y axis to `y/100`% with a duration `duration` and ease `ease`.
+## decoration:movesy(beat, v, duration, ease)
+Scales the decoration on the y axis to `v`% with a duration `duration` and ease `ease`.  
+`v` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
 mycooldeco:movesy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycooldeco's vertical size to 150% with a duration of 1 beat and InQuint ease.
 ```
 
-## decoration:rotate(beat, rot, duration, ease)
-Rotates the decoration to `rot` degrees with a duration `duration` and ease `ease`.
+## decoration:rotate(beat, v, duration, ease)
+Rotates the decoration to `v` degrees with a duration `duration` and ease `ease`.  
+`v` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
