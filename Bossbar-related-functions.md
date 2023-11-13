@@ -22,8 +22,8 @@ Creates a new boss bar for room index `room`, with two components: the patient a
 The bar uses a few tags and conditionals for its functionality, all with the prefix `dn.bossbar(room)`, with `room` being the index of the bar's room. The tags used are: 
 - `[onMiss]dn.bossbar(room)` is the tag used to handle misses on the bar.  
 - `[onHit]dn.bossbar(room)` is the tag used to handle hits on the bar.  
-- `dn.bossbar(room).patientupdate` is the tag used to handle updating the patient's hp.  
-- `dn.bossbar(room).virushp` is the tag used to handle updating the virus' hp. (realised this discrepancy too late. oops)   
+- `dn.bossbar(room).patientupdatehp` is the tag used to handle updating the patient's hp.  
+- `dn.bossbar(room).virusupdatehp` is the tag used to handle updating the virus' hp.   
 
 And the conditionals are:
 - `dn.bossbar(room).stillalive` is a conditional that returns true if `patienthpvar` is above 0.
