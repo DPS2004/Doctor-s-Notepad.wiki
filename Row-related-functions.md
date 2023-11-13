@@ -23,7 +23,7 @@ mycoolrow:setroom(6, 0) -- and at beat 6 it will be moved into room 0.
 
 ## row:movex(beat, x, duration, ease)
 Moves the row to `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 (left side of the room) to 1 (right side of the room). 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula. 
 
 Example:
 ```lua
@@ -33,7 +33,7 @@ mycoolrow:movex(6, '{f0}', 1, 'Linear') -- and at beat 6, move to f0 over 1 beat
 
 ## row:movey(beat, y, duration, ease)
 Moves the row to `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -42,7 +42,7 @@ mycoolrow:movey(6, 30, 0, 'OutQuad') -- at beat 6, move mycoolrow's y position t
 
 ## row:movesx(beat, x, duration, ease)
 Scales the row on the x axis to `x` times its original size with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -51,7 +51,7 @@ mycoolrow:movesx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's horizontal si
 
 ## row:movesy(beat, y, duration, ease)
 Scales the row on the y axis to `y` times its original size with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -60,7 +60,7 @@ mycoolrow:movesy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolrow's vertical si
 
 ## row:rotate(beat, rot, duration, ease)
 Rotates the row to `rot` degrees with a duration `duration` and ease `ease`.  
-`rot` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`rot` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -77,7 +77,7 @@ mycoolrow:movepivot(2, 0.5, 1, 'InExpo') -- at beat 2, move the row's pivot to i
 
 ## row:movecx(beat, x, duration, ease)
 Offsets the row's character from its original position by `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -86,7 +86,7 @@ mycoolrow:movecx(2, -5, 0.5, 'InElastic') -- at beat 2, offset the row's charact
 
 ## row:movecy(beat, y, duration, ease)
 Offsets the row's character from its original position by `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -95,7 +95,7 @@ mycoolrow:movecy(2, 10, 0.5, 'InElastic') -- at beat 2, offset the row's charact
 
 ## row:crotate(beat, rot, duration, ease)
 Rotates the row's character to `rot` degrees with a duration `duration` and ease `ease`.  
-`rot` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`rot` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -104,7 +104,7 @@ mycoolrow:crotate(4, -90, 1, 'OutElastic') -- at beat 4, rotate mycoolrow's char
 
 ## row:movecsx(beat, x, duration, ease)
 Scales the row's character on the x axis to `x` times its original size with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -113,7 +113,7 @@ mycoolrow:movecsx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's character's 
 
 ## row:movecsy(beat, y, duration, ease)
 Scales the row's character on the y axis to `y` times its original size with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula. 
 
 Example:
 ```lua
@@ -122,7 +122,7 @@ mycoolrow:movecsy(6, 1.5, 1, 'InQuint') -- at beat 6, set mycoolrow's character'
 
 ## row:movehx(beat, x, duration, ease)
 Offsets the row's heart from its original position by `x`% on the x axis at beat `beat` with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula. 
 
 Example:
 ```lua
@@ -131,7 +131,7 @@ mycoolrow:movehx(2, -5, 0.5, 'InElastic') -- at beat 2, offset the row's heart b
 
 ## row:movehy(beat, y, duration, ease)
 Offsets the row's heart from its original position by `y`% on the y axis at beat `beat` with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -140,7 +140,7 @@ mycoolrow:movehy(2, 10, 0.5, 'InElastic') -- at beat 2, offset the row's heart b
 
 ## row:hrotate(beat, rot, duration, ease)
 Rotates the row's heart to `rot` degrees with a duration `duration` and ease `ease`.  
-`rot` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`rot` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -149,7 +149,7 @@ mycoolrow:hrotate(4, -90, 1, 'OutElastic') -- at beat 4, rotate mycoolrow's hear
 
 ## row:movehsx(beat, x, duration, ease)
 Scales the row's heart on the x axis to `x` times its original size with a duration `duration` and ease `ease`.  
-`x` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`x` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
@@ -158,7 +158,7 @@ mycoolrow:movehsx(8, 2, 1, 'InQuint') -- at beat 8, set mycoolrow's heart's hori
 
 ## row:movehsy(beat, y, duration, ease)
 Scales the row's heart on the y axis to `y` times its original size with a duration `duration` and ease `ease`.  
-`y` can be a string surrounded by `{}` instead, representing a RDCode formula. If supplied in this format, the value goes from 0 to 1. 
+`y` can be a string surrounded by `{}` instead, representing a RDCode formula.
 
 Example:
 ```lua
