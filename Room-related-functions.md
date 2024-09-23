@@ -741,6 +741,96 @@ Example:
 mycoolroom:wavyrows(2, true, 20, 4, 2)
 ```
 
+## room:brightness(beat, state, intensity, duration, ease)
+Enable or disable the 'Brightness' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Can also be applied on-top.  
+
+Example:
+```lua
+mycoolroom:brightness(2, true, 75, 2, 'InExpo')
+```
+
+## room:contrast(beat, state, intensity, duration, ease)
+Enable or disable the 'Brightness' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Can also be applied on-top.  
+
+Example:
+```lua
+mycoolroom:contrast(2, true, 75, 2, 'InExpo')
+```
+
+## room:saturation(beat, state, intensity, duration, ease)
+Enable or disable the 'Brightness' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Can also be applied on-top.  
+
+Example:
+```lua
+mycoolroom:saturation(2, true, 75, 2, 'InExpo')
+```
+
+## room:blur(beat, state, intensity, duration, ease)
+Enable or disable the 'Blur' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+
+Example:
+```lua
+mycoolroom:blur(2, true, 75, 2, 'InExpo')
+```
+
+## room:radialblur(beat, state, intensity, duration, ease)
+Enable or disable the 'Radial Blur' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+
+Example:
+```lua
+mycoolroom:radialblur(2, true, 75, 2, 'InExpo')
+```
+
+## room:dotmatrix(beat, state, intensity, duration, ease)
+Enable or disable the 'Dot Matrix' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Has an alias, `dots`.
+
+Example:
+```lua
+mycoolroom:dotmatrix(2, true, 75, 2, 'InExpo')
+mycoolroom:dots(3)
+```
+
+## room:tutorialnotes(beat, state, intensity, color, duration, ease)
+Enable or disable the 'Tutorial Notes' preset according to `state`, with an intensity of `intensity`%, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Color is a string in hexadecimal format, like `'000000'`.  
+Has an alias, `tutorial`.
+
+Example:
+```lua
+mycoolroom:tutorialnotes(2, true, 75, '00FF00', 2, 'InExpo')
+mycoolroom:tutorial(3)
+```
+
+## room:diamonds(beat, state, intensity, color, duration, ease)
+Enable or disable the 'Diamonds' preset according to `state`, with an intensity of `intensity`%, with `color` color, with a duration of `duration` beats and `ease` ease.  
+Omit `state` to toggle it instead!  
+Color is a string in hexadecimal format, like `'000000'`.
+
+Example:
+```lua
+mycoolroom:diamonds(2, true, 75, 'FF0000', 2, 'InExpo')
+```
+
+## room:balloons(beat, state)
+Enable or disable the 'Balloons' preset according to `state`.  
+Omit `state` to toggle it instead!  
+
+Example:
+```lua
+mycoolroom:balloons(2, true)
+```
+
 ## room:flash(beat, startcolor, startopacity, endcolor, endopacity, duration, ease, bg)
 Flashes the room at beat `beat`, starting at the color `startcolor` with an opacity of `startopacity`, transitioning to a color of `endcolor` with an opacity of `endopacity` for `duration` beats, with `ease` easing.  
 If `bg` is true, it will flash in the background layer.  
