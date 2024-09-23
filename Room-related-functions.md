@@ -233,8 +233,31 @@ mycoolroom:floatingtext(3.5, 'Yo!\nYo, again!\nwoo', {1, 3}, 50, 50, 16, 0, 'Fad
 -- additionally, text color is red ('ff0000') and outline color is blue ('0000ff')
 ```
 
-## room:settheme(beat, theme)
-Set the room's theme to `theme` at beat `beat`.
+## room:settheme(beat, theme, variant, skipPaintEffects)
+Set the room's theme to `theme`, with variant `variant` at beat `beat`.  
+A theme may have various variants, and one must be specified in case it does.  
+Additionally, some themes include Paint Row effects in themselves - in which case, `skipPaintEffects` can be set to `true` to avoid them being run.
+
+### Theme variants
+- `'Intimate'`: `'Standard'`, `'Simple'`
+- `'Insomniac'`: `'Day'`, `'Night'`
+- `'Crosses'`: `'Straight'`, `'Falling'`
+- `'CubesFalling'`: `'Standard'`, `'NiceBlue'`
+- `'Rooftop'`: `'Standard'`, `'Summer'`, `'Autumn'`
+- `'Sky'`: `'Day'`, `'Night'`
+- `'CoffeeShop'`: `'Day'`, `'Night'`
+- `'Garden'`: `'Day'`, `'Night'`
+- `'Train'`: `'Day'`, `'Night'`
+- `'Desert'`: `'Day'`, `'Night'`
+- `'HospitalWard'`:`'Day'`, `'Night'`
+- `'ColeWard'`:`'Night'`, `'Sunrise'`
+- `'Skyline'`: `'Pink'`, `'Blue'`
+- `'FloatingHeart'`: `'Standard'`, `'WithCubes'`
+- `'FloatingHeartBroken'`: `'Standard'`, `'WithCubes'`
+- `'Stadium'`: `'Sunny'`, `'Stormy'`
+- `'AthleteWard'`: `'Day'`, `'Night'`
+
+(if using themes not in the above list, the value of `variant` is not taken into consideration)
 
 Example:
 ```lua
