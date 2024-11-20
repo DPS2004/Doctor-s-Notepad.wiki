@@ -9,9 +9,7 @@ Creates a new boss bar for room index `room`, with two components: the patient a
 
 `gameoverfunc` is a function that will take the first beat of `gameoverbar` as a parameter.  
 
-`applyweight`, if supplied and set to `true`, will read from `weightvar` instead of damaging a constant 1 from the hp on hit/miss. If not supplied, 
-
-`weightvar` will not be set or used at all.  
+`applyweight`, if supplied and set to `true`, will read from `weightvar` instead of damaging a constant 1 from the hp on hit/miss. If not supplied, `weightvar` will not be set or used at all.  
 
 `hpflash` is the duration for the regular low hp flashing animation and duration of the white flash on bar damage.  
 
